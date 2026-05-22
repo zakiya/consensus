@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Consensus</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <section id="intro" class="view">
+        <h1>Consensus</h1>
+        <p class="lede">
+          You'll be shown a series of statements. For each one, choose whether you
+          <em>agree</em>, <em>disagree</em>, or are <em>unsure</em>. When you're done,
+          you'll see how your answers compare to everyone else's.
+        </p>
+        <button id="begin-btn" class="primary">Begin</button>
+      </section>
+
+      <section id="statement" class="view hidden">
+        <p class="progress"><span id="progress-current">1</span> / <span id="progress-total">0</span></p>
+        <p id="statement-text" class="statement-text"></p>
+        <div class="answers">
+          <button class="answer agree" data-answer="agree">Agree</button>
+          <button class="answer unsure" data-answer="unsure">Unsure</button>
+          <button class="answer disagree" data-answer="disagree">Disagree</button>
+        </div>
+      </section>
+
+      <section id="loading" class="view hidden">
+        <p>Submitting your answers…</p>
+      </section>
+
+      <section id="results" class="view hidden">
+        <h2>Your results</h2>
+        <div id="alignment" class="alignment"></div>
+        <p class="participants"><span id="participant-count"></span></p>
+        <ol id="results-list" class="results-list"></ol>
+        <p class="legend">
+          <span class="swatch agree"></span> Agree
+          <span class="swatch disagree"></span> Disagree
+          <span class="swatch unsure"></span> Unsure
+          <span class="your-pick-badge">YOU</span> = your pick
+        </p>
+        <button id="retake-btn" class="secondary">Retake</button>
+      </section>
+
+      <section id="error" class="view hidden">
+        <h2>Something went wrong</h2>
+        <p id="error-message"></p>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

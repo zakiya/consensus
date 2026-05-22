@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "defaultMode": "acceptEdits",
+    "allow": [
+      "Bash(ls:*)",
+      "Bash(grep *)",
+      "Bash(docker info *)",
+      "Bash(make generate-jwt-keys *)",
+      "Bash(make DETACH=true start)",
+      "Bash(open -a Docker)",
+      "Bash(make start *)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)"
+    ]
+  }
+}
